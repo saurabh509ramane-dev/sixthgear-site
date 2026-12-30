@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sixth Gear: Road to Legend — TorshLab</title>
+  <meta name="description" content="Sixth Gear: Road to Legend is a fast, skill-based motorcycle racing game for Android by TorshLab." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: #232c3d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --accent-soft: rgba(249, 115, 22, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #182132 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin: 0 0 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: #cbd5e1;
+    }
+    li + li { margin-top: 6px; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: opacity 0.15s ease;
+    }
+    a.btn:hover { opacity: 0.88; }
+    a.btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    a.btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">TorshLab • Android</span>
+    <h1>Sixth Gear: Road to Legend</h1>
+    <p class="subtitle">
+      A fast, offline-friendly motorcycle racing game built for smooth mobile controls, tight apexes, and progression from rookie to legend.
+    </p>
+
+    <section class="card">
+      <h2>Highlights</h2>
+      <ul>
+        <li>Six handcrafted circuits including Harbour GP, with Mirror layouts</li>
+        <li>Career, Race Weekend, Endurance (3/5/8 laps), Time Trial, Daily Featured Event, and post-Legend Masters tier</li>
+        <li>Upgradable bikes, custom rider identity, ghost laps, and Replay Photo Mode</li>
+        <li>Tilt, touch, and gamepad controller support across 6 languages</li>
+        <li>No account required — progress is saved locally on your device</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Support</h2>
+      <p style="margin: 0; color: #cbd5e1;">
+        Questions, bug reports, or privacy requests? Email us at
+        <a href="mailto:torshlab.games@gmail.com" style="color: var(--accent);">torshlab.games@gmail.com</a>.
+      </p>
+    </section>
+
+    <div class="links">
+      <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
+      <a class="btn btn-secondary" href="mailto:torshlab.games@gmail.com">Contact Support</a>
+    </div>
+
+    <footer>
+      &copy; 2026 TorshLab. App ID: <code>com.torshlab.sixthgear</code> &middot;
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
